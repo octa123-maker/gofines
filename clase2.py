@@ -65,6 +65,14 @@
 "ejercicio 4"
 
 #num = int(input("ingrese un numero: "))
+setsd
+fd
+fgh d
+fg
+df
+gd
+finallydf 
+
 
 #if num % 2 == 0:
 #    print(num ,"es par")
